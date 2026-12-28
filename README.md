@@ -13,7 +13,7 @@ This dashboard shows which products and outlets drive Blinkit’s sales. It is i
 • 📁 File Format: .pbix for development, .png for previews
 
 3. Data Source
-Source: https://www.kaggle.com/datasets/anushka29/decathalon-data
+Source: https://drive.google.com/drive/folders/1mKh61zKVBnPJN0A5lc77osGNkmNa-loI
 
 Blinkit grocery sales data with item details (type, fat content, visibility, rating) and outlet details (type, size, location tier, establishment year).
 
