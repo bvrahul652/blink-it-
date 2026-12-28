@@ -52,3 +52,4 @@ Business Impact & Insights
 • Volume drives the gaps between outlet types: average sales stay between $140 and $142, so differences in total sales come mainly from item count.
 
 5.screenshot/demos
+https://github.com/bvrahul652/blink-it-/blob/main/Screenshot%202026-12-28%20022222.png
